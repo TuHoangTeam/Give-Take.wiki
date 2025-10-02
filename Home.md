@@ -70,6 +70,8 @@ Là một ứng dụng di động, "Give & Take" có thể được truy cập m
 ***
 
 ## 6. Business Model Canvas
+[Business Canvas.docx](https://docs.google.com/document/d/1lOwqKR7MGrVAJItSyW7CSDXG5GSh9GeW0kU5gH3EJxA/edit?usp=sharing)
+
 ![alt](https://github.com/TuHoangTeam/Give-Take/blob/main/business%20canvas-TuHoang.png)
 
 ***
