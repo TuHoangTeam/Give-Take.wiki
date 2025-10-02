@@ -1,18 +1,18 @@
 # Give & Take Wiki Home
 ## Mục lục
-[1. What — Give & Take là gì](https://github.com/TuHoangTeam/Give-Take/wiki/Home/_edit#1-what--give--take-l%C3%A0-g%C3%AC)
+[1. What — Give & Take là gì](https://github.com/TuHoangTeam/Give-Take/wiki#1-what--give--take-l%C3%A0-g%C3%AC)
 
-[2. Why — Tại sao cần Give & Take](https://github.com/TuHoangTeam/Give-Take/wiki/Home/_edit#2-why--t%E1%BA%A1i-sao-c%E1%BA%A7n-give--take)
+[2. Why — Tại sao cần Give & Take](https://github.com/TuHoangTeam/Give-Take/wiki#2-why--t%E1%BA%A1i-sao-c%E1%BA%A7n-give--take)
 
-[3. How — Give & Take hoạt động như thế nào](https://github.com/TuHoangTeam/Give-Take/wiki/Home/_edit#2-why--t%E1%BA%A1i-sao-c%E1%BA%A7n-give--take)
+[3. How — Give & Take hoạt động như thế nào](https://github.com/TuHoangTeam/Give-Take/wiki#3-how--give--take-ho%E1%BA%A1t-%C4%91%E1%BB%99ng-nh%C6%B0-th%E1%BA%BF-n%C3%A0o)
 
-[4. Who — Ai sẽ sử dụng Give & Take](https://github.com/TuHoangTeam/Give-Take/wiki/Home/_edit#4-who--ai-s%E1%BA%BD-s%E1%BB%AD-d%E1%BB%A5ng-give--take)
+[4. Who — Ai sẽ sử dụng Give & Take](https://github.com/TuHoangTeam/Give-Take/wiki#4-who--ai-s%E1%BA%BD-s%E1%BB%AD-d%E1%BB%A5ng-give--take)
 
-[5. Where — Give & Take được sử dụng ở đâu](https://github.com/TuHoangTeam/Give-Take/wiki/Home/_edit#5-where--give--take-%C4%91%C6%B0%E1%BB%A3c-s%E1%BB%AD-d%E1%BB%A5ng-%E1%BB%9F-%C4%91%C3%A2u)
+[5. Where — Give & Take được sử dụng ở đâu](https://github.com/TuHoangTeam/Give-Take/wiki#5-where--give--take-%C4%91%C6%B0%E1%BB%A3c-s%E1%BB%AD-d%E1%BB%A5ng-%E1%BB%9F-%C4%91%C3%A2u)
 
-[6. Business Model Canvas](https://github.com/TuHoangTeam/Give-Take/wiki/Home/_edit#6-business-model-canvas)
+[6. Business Model Canvas](https://github.com/TuHoangTeam/Give-Take/wiki#6-business-model-canvas)
 
-[7. Hướng dẫn cài đặt & sử dụng](https://github.com/TuHoangTeam/Give-Take/wiki/Home/_edit#7-h%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-c%C3%A0i-%C4%91%E1%BA%B7t--s%E1%BB%AD-d%E1%BB%A5ng)
+[7. Hướng dẫn cài đặt & sử dụng](https://github.com/TuHoangTeam/Give-Take/wiki#7-h%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-c%C3%A0i-%C4%91%E1%BA%B7t--s%E1%BB%AD-d%E1%BB%A5ng)
 
 ***
 
