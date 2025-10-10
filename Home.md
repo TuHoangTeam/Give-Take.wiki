@@ -12,23 +12,8 @@ Chào mừng đến với Wiki của dự án Give & Take. Đây là trung tâm 
 5. [User Flows]()
 
 
-
-[1. What — Give & Take là gì](https://github.com/TuHoangTeam/Give-Take/wiki#1-what--give--take-l%C3%A0-g%C3%AC)
-
-[2. Why — Tại sao cần Give & Take](https://github.com/TuHoangTeam/Give-Take/wiki#2-why--t%E1%BA%A1i-sao-c%E1%BA%A7n-give--take)
-
-[3. How — Give & Take hoạt động như thế nào](https://github.com/TuHoangTeam/Give-Take/wiki#3-how--give--take-ho%E1%BA%A1t-%C4%91%E1%BB%99ng-nh%C6%B0-th%E1%BA%BF-n%C3%A0o)
-
-[4. Who — Ai sẽ sử dụng Give & Take](https://github.com/TuHoangTeam/Give-Take/wiki#4-who--ai-s%E1%BA%BD-s%E1%BB%AD-d%E1%BB%A5ng-give--take)
-
-[5. Where — Give & Take được sử dụng ở đâu](https://github.com/TuHoangTeam/Give-Take/wiki#5-where--give--take-%C4%91%C6%B0%E1%BB%A3c-s%E1%BB%AD-d%E1%BB%A5ng-%E1%BB%9F-%C4%91%C3%A2u)
-
-[6. Business Model Canvas](https://github.com/TuHoangTeam/Give-Take/wiki#6-business-model-canvas)
-
-[7. Hướng dẫn cài đặt & sử dụng](https://github.com/TuHoangTeam/Give-Take/wiki#7-h%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-c%C3%A0i-%C4%91%E1%BA%B7t--s%E1%BB%AD-d%E1%BB%A5ng)
-
 ***
-## Project Overview
+## 1. Project Overview
 - Project Name: Give & Take
 
 - Slogan: Đồ cũ người bỏ, đồ mới người cần - Kết nối cộng đồng, lan tỏa giá trị.
@@ -36,64 +21,85 @@ Chào mừng đến với Wiki của dự án Give & Take. Đây là trung tâm 
 - Project Purpose and Goals:
 "Give & Take" là một ứng dụng di động được xây dựng để giải quyết vấn đề xử lý đồ cũ đang gây nhiều bất cập về môi trường, xã hội và niềm tin. Dự án nhằm mục tiêu tạo ra một nền tảng kết nối cộng đồng, đặc biệt là sinh viên và các cộng đồng địa phương (khu trọ, trường học), để họ có thể dễ dàng cho đi, trao đổi hoặc bán lại những món đồ không còn sử dụng. Mục tiêu của chúng tôi là thúc đẩy lối sống bền vững, giảm thiểu rác thải, xây dựng một cộng đồng chia sẻ dựa trên sự tin tưởng và tiện lợi.
 
-## 1. What — Give & Take là gì
-"Give & Take" là một ứng dụng di động hỗ trợ chia sẻ đồ cũ, được thiết kế đặc biệt để kết nối cộng đồng trong việc trao đổi, tặng hoặc bán các món đồ không còn sử dụng. Cốt lõi của ứng dụng là nền tảng giúp người dùng dễ dàng đăng tải và tìm kiếm đồ cũ (như quần áo, sách vở, dụng cụ học tập, đồ điện tử nhỏ), thúc đẩy lối sống bền vững và giảm lãng phí. Nó tập trung vào cộng đồng địa phương như sinh viên, khu trọ hoặc trường học, với các tính năng như hệ thống điểm uy tín để xây dựng niềm tin và động lực tham gia.
 
 ***
 
-## 2. Why — Tại sao cần Give & Take
-Vấn đề này tồn tại đã lâu vì nhiều lý do:
+## 2. Market Research
+### Tổng quan:
+Thị trường hiện tại có nhiều nền tảng cho phép trao đổi đồ cũ, tuy nhiên chủ yếu tập trung vào mục đích mua bán và chưa giải quyết triệt để các rào cản về niềm tin, sự tiện lợi cho việc cho/tặng miễn phí trong cộng đồng nhỏ.  Chúng tôi đã nghiên cứu 5 giải pháp tương tự để xác định khoảng trống thị trường.
 
-Thiếu hệ thống hiệu quả: Việc xử lý đồ cũ thủ công gây bất tiện, tốn thời gian, dẫn đến lãng phí và ô nhiễm môi trường (rác thải khó phân hủy, bãi rác quá tải).
-Thiếu niềm tin: Người dùng gặp khó khăn trong việc xác thực chất lượng và uy tín của người trao đổi.
-Xem nhẹ bền vững: Mặc dù nhiều người quan tâm bảo vệ môi trường (hơn 70% theo khảo sát), nhưng thiếu nền tảng khuyến khích tái sử dụng trong cộng đồng địa phương.
+### Phân tích đối thủ cạnh tranh:
+``<html>``
+``<body>``
+``<!--StartFragment--><html><head></head><body><div contenteditable="true" translate="no" class="ProseMirror" style="animation: 0s ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(27, 28, 29); inset: auto; clear: none; clip: auto; color: rgb(27, 28, 29); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 0px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgba(0, 0, 0, 0) solid 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;">``
+``Tên sản phẩm | Điểm mạnh | Điểm yếu | Khoảng trống cho Give & Take``
+``-- | -- | -- | --``
+``Chợ Tốt | - Giao diện đơn giản, dễ đăng tin.- Phổ biến tại Việt Nam, lượng người dùng lớn.- Hỗ trợ lọc theo vị trí. | - Thiếu hệ thống xác thực người dùng mạnh mẽ, dễ lừa đảo.- Chủ yếu là mua bán, không tập trung vào cho/tặng miễn phí. |  ``
+``Facebook Marketplace | - Tích hợp sẵn với Facebook, dễ tiếp cận.- Niềm tin dựa trên profile cá nhân, bạn chung.- Lọc vị trí tốt. | - Không được thiết kế chuyên cho việc cho/tặng.- Nhiều tin giả, khó kiểm soát chất lượng. |  ``
+``5giay.vn | - Là một diễn đàn rao vặt lâu đời, miễn phí. | - Giao diện lỗi thời, khó sử dụng với người trẻ.- Không có chat tích hợp, không có hệ thống xác thực.- Không phù hợp cho thiết bị di động. |  ``
+``Shopee (Used Items) | - Hệ thống đánh giá và đảm bảo (Shopee Guarantee) tạo niềm tin cao.- Giao diện và bộ lọc quen thuộc, tốt. | - Tập trung hoàn toàn vào bán hàng, không có tính năng cho/tặng.- Phí vận chuyển có thể cao.- Mang tính toàn quốc, thiếu kết nối cộng đồng địa phương. |  ``
+``Olio (App quốc tế) | - Tập trung mạnh vào chia sẻ miễn phí (đặc biệt là đồ ăn).- Xây dựng cộng đồng địa phương mạnh mẽ. | - Chưa phổ biến tại Việt Nam.- Giao diện có thể hơi phức tạp cho người mới. | Học hỏi mô hình tập trung vào cộng đồng địa phương và áp dụng cho thị trường đồ cũ đa dạng hơn tại Việt Nam.``
 
-Người dùng thông thường (đặc biệt sinh viên) thường vứt bỏ hoặc giữ đồ cũ thay vì trao đổi, trong khi các giải pháp hiện tại như Chợ Tốt hay Facebook Marketplace chủ yếu tập trung vào bán hàng, thiếu tính năng donate cộng đồng và achievement. "Give & Take" ra đời để lấp đầy khoảng trống này, cung cấp giải pháp tiện lợi, xây dựng cộng đồng và thúc đẩy hành vi xanh.
+``</div></body></html><!--EndFragment-->``
+``</body>``
+``</html>``
 
-***
-
-## 3. How — Give & Take hoạt động như thế nào
-Sau khi trải qua việc [Phân tích thị trường và Khảo sát thị trường](https://docs.google.com/document/d/1y20QDG6WfCIFDBPblEE7Ou_b0xf-ignmY4v3_hM7xaI/edit?usp=sharing)  (với 60 phản hồi, chủ yếu từ sinh viên 18-24 tuổi), việc phát triển ứng dụng sẽ được chia làm hai giai đoạn:
-Xây dựng giao diện đơn giản nơi người dùng có thể đăng tải đồ cũ và tìm kiếm theo nhu cầu.
-Áp dụng các tính năng nâng cao để tăng tương tác và niềm tin.
-### 3.1. Chức năng cốt lõi (Core Feature):
-
-Đăng món đồ kèm hình ảnh, tình trạng, vị trí.
-Bộ lọc tìm kiếm (quần áo, sách, đồ dùng học tập, đồ gia dụng…).
-Chat để hẹn trao đổi/nhận đồ.
-Hệ thống điểm uy tín hoặc “achievement” dựa trên số món đã cho/tặng thành công, tạo động lực giúp đỡ cộng đồng.
-
-### 3.2. Chức năng nâng cao:
-
-Thông báo cho khách hàng về món đồ trong wishlist đã có trên app.
-Kiểm duyệt độ tin cậy của người đăng tin (xác thực danh tính, đánh giá từ người dùng).
-Tích hợp thông tin chi tiết như năm sản xuất, lý do tặng, để tăng niềm tin.
-Hỗ trợ cộng đồng địa phương: Lọc theo trường học/khu trọ, khuyến khích giao dịch miễn phí.
+### Gaps and Opportunities (Khoảng trống và Cơ hội):
+Nghiên cứu cho thấy một khoảng trống rõ ràng trên thị trường: thiếu một nền tảng tập trung vào việc cho/tặng miễn phí trong các cộng đồng địa phương (như trường đại học, khu trọ). Các giải pháp hiện tại yếu về việc xây dựng niềm tin thông qua xác thực và thiếu các cơ chế tạo động lực (gamification, achievement) để khuyến khích hành vi tái sử dụng. Đây chính là cơ hội để "Give & Take" phát triển, mang đến một giải pháp chuyên biệt, tiện lợi và đáng tin cậy.
 
 ***
+## 3. Business Model Canvas
+Dưới đây là Mô hình Kinh doanh cho ứng dụng Give & Take.
 
-##  4. Who — Ai sẽ sử dụng Give & Take
-Đối tượng mục tiêu là tất cả những người có hứng thú với việc tái sử dụng đồ cũ, từ những người mới bắt đầu muốn xử lý đồ thừa một cách bền vững cho đến những người dùng chuyên sâu muốn xây dựng cộng đồng xanh. Cụ thể:
-
-Người cho đi: Cá nhân, hộ gia đình muốn xử lý đồ cũ nhưng vẫn còn giá trị sử dụng.
-Người nhận: Sinh viên, người thu nhập thấp, người yêu thích lối sống tiết kiệm và tái sử dụng.
-Tổ chức: Các nhóm thiện nguyện, trung tâm tái chế, tổ chức bảo vệ môi trường.
-
-Dựa trên khảo sát, 70-80% là sinh viên 18-24 tuổi, với hơn 80% sẵn sàng sử dụng và giới thiệu app.
+### Unique Value Proposition (Điểm giá trị độc đáo):
+So với các đối thủ, "Give & Take" không chỉ là một nền tảng trao đổi, mà là một công cụ xây dựng cộng đồng bền vững. Chúng tôi tập trung vào việc cho đi miễn phí, thúc đẩy tương tác trong phạm vi hẹp (trường học/khu trọ), và xây dựng niềm tin thông qua hệ thống xác thực và điểm uy tín/thành tựu (achievement)  - điều mà các nền tảng thương mại điện tử thuần túy bỏ qua.
 
 ***
+## 4. MVP Features (Tính năng cho phiên bản MVP)
+Dựa trên phân tích khảo sát và để đảm bảo ra mắt sản phẩm nhanh chóng, chúng tôi sử dụng ma trận Tác động - Nỗ lực (Impact-Effort Matrix) để xác định các tính năng cốt lõi cho phiên bản MVP.
 
-## 5. Where — Give & Take được sử dụng ở đâu
-Là một ứng dụng di động, "Give & Take" có thể được truy cập mọi lúc, mọi nơi, trên cả iOS và Android. Tập trung vào cộng đồng địa phương như trường đại học, khu trọ, hoặc mạng xã hội (Facebook, TikTok), với kênh phân phối qua App Store, Google Play và website cơ bản.
+### Impact-Effort Matrix:
+
+
+
+
+### Justification for MVP Features (Lý giải lựa chọn):
+
+Các tính năng trong nhóm "Do First" được chọn cho MVP vì chúng giải quyết trực tiếp nhu cầu lớn nhất của người dùng với nỗ lực phát triển hợp lý:
+   - Đăng và tìm kiếm đồ dễ dàng: 73.3% người dùng cho rằng đây là tính năng quan trọng nhất.  Nó là chức năng cốt lõi của ứng dụng.
+   - Chat trực tiếp: 60% người dùng mong muốn tính năng này để dễ dàng hẹn gặp và trao đổi. 
+- Bộ lọc tìm kiếm chi tiết: 50% người dùng muốn có bộ lọc để tìm kiếm hiệu quả hơn.  MVP sẽ bao gồm các bộ lọc cơ bản nhất.
+- Đăng ký/Đăng nhập: Cần thiết để quản lý người dùng và xây dựng niềm tin.
+Các tính năng về uy tín và xác thực (Plan) có tác động rất cao (78.3% người dùng tin tưởng hơn nếu thông tin được xác thực ), nhưng đòi hỏi nỗ lực lớn hơn nên sẽ được phát triển ngay sau MVP.
+
 
 ***
+## 5. User Flows (Luồng người dùng)
+Dưới đây là luồng xử lý cho 2 tính năng MVP quan trọng nhất.
 
-## 6. Business Model Canvas
-[Business Canvas.docx](https://docs.google.com/document/d/1lOwqKR7MGrVAJItSyW7CSDXG5GSh9GeW0kU5gH3EJxA/edit?usp=sharing)
+### User Flow 1: Đăng một món đồ cũ để cho đi
+**1. Bắt đầu**: Người dùng mở ứng dụng và đã đăng nhập.
+**2. Nhấn nút "Đăng tin":** Nhấn vào biểu tượng dấu "+" trên thanh điều hướng.
+**3. Thêm hình ảnh:** Chọn tải lên ảnh từ thư viện hoặc chụp ảnh mới.
+**4. Nhập thông tin:**
+  - Tiêu đề món đồ.
+  - Mô tả chi tiết (tình trạng, lý do cho đi). 
+  - Chọn danh mục (quần áo, sách, đồ điện tử...).
+  - Chọn hình thức (Cho tặng / Trao đổi).
+**5. Chọn vị trí: Chọn khu vực/trường học.
+**6. Xác nhận và Đăng: Xem lại thông tin và nhấn "Đăng".
+7. Kết thúc: Món đồ xuất hiện trên trang chủ và trong hồ sơ cá nhân của người dùng.
 
-![alt](https://github.com/TuHoangTeam/Give-Take/blob/main/business%20canvas-TuHoang.png)
+### User Flow 2: Tìm và liên hệ xin một món đồ
+1. Bắt đầu: Người dùng mở ứng dụng và đã đăng nhập.
+2. Tìm kiếm:
+   - Sử dụng thanh tìm kiếm để nhập từ khóa.
+   - Hoặc, sử dụng bộ lọc để thu hẹp kết quả theo danh mục, vị trí.
+3. Xem danh sách kết quả: Lướt xem các món đồ phù hợp.
+4. Chọn một món đồ: Nhấn vào một món đồ để xem chi tiết (hình ảnh, mô tả, thông tin người đăng).
+5. Bắt đầu trò chuyện: Nhấn nút "Chat" hoặc "Tôi muốn xin".
+6. Gửi tin nhắn: Soạn và gửi tin nhắn cho người đăng để hỏi thêm thông tin hoặc hẹn thời gian/địa điểm nhận đồ.
+7. Kết thúc: Cuộc trò chuyện được mở ra trong tab "Tin nhắn".
 
-***
 
-## 7. Hướng dẫn cài đặt & sử dụng
-Will update in future!!
+
