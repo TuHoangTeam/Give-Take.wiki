@@ -114,5 +114,80 @@ Dưới đây là luồng xử lý cho 2 tính năng MVP quan trọng nhất.
 6. Gửi tin nhắn: Soạn và gửi tin nhắn cho người đăng để hỏi thêm thông tin hoặc hẹn thời gian/địa điểm nhận đồ.
 7. Kết thúc: Cuộc trò chuyện được mở ra trong tab "Tin nhắn".
 
+## 5. User Flows (Luồng người dùng)
+Dưới đây là các luồng tính năng MVP quan trọng.
 
+### User Flow 1: Đăng một món đồ cũ để cho đi
+1. Bắt đầu**: Người dùng mở ứng dụng và đã đăng nhập.
+2. Nhấn nút "Đăng tin":** Nhấn vào biểu tượng dấu "+" trên thanh điều hướng.
+3. Thêm hình ảnh:** Chọn tải lên ảnh từ thư viện hoặc chụp ảnh mới.
+4. Nhập thông tin:**
+  - Tiêu đề món đồ.
+  - Mô tả chi tiết (tình trạng, lý do cho đi). 
+  - Chọn danh mục (quần áo, sách, đồ điện tử...).
+  - Chọn hình thức (Cho tặng / Trao đổi).
+5. Chọn vị trí: Chọn khu vực/trường học.
+6. Xác nhận và Đăng: Xem lại thông tin và nhấn "Đăng".
+7. Kết thúc: Món đồ xuất hiện trên trang chủ và trong hồ sơ cá nhân của người dùng.
+
+### User Flow 2: Tìm và liên hệ xin một món đồ
+1. Bắt đầu: Người dùng mở ứng dụng và đã đăng nhập.
+2. Tìm kiếm:
+   - Sử dụng thanh tìm kiếm để nhập từ khóa.
+   - Hoặc, sử dụng bộ lọc để thu hẹp kết quả theo danh mục, vị trí.
+3. Xem danh sách kết quả: Lướt xem các món đồ phù hợp.
+4. Chọn một món đồ: Nhấn vào một món đồ để xem chi tiết (hình ảnh, mô tả, thông tin người đăng).
+5. Bắt đầu trò chuyện: Nhấn nút "Chat" hoặc "Tôi muốn xin".
+6. Gửi tin nhắn: Soạn và gửi tin nhắn cho người đăng để hỏi thêm thông tin hoặc hẹn thời gian/địa điểm nhận đồ.
+7. Kết thúc: Cuộc trò chuyện được mở ra trong tab "Tin nhắn".
+
+### User Flow 3: Đăng ký tài khoản mới
+Luồng này mô tả các bước một người dùng mới thực hiện để tạo tài khoản, một bước quan trọng để xây dựng một cộng đồng đáng tin cậy.
+
+1. Bắt đầu: Người dùng mở ứng dụng lần đầu tiên.
+2. Màn hình chào mừng: Ứng dụng hiển thị màn hình chào mừng với hai lựa chọn: "Đăng nhập" và "Đăng ký".
+3. Chọn "Đăng ký": Người dùng nhấn vào nút "Đăng ký".
+4. Nhập thông tin: Ứng dụng hiển thị form đăng ký yêu cầu các thông tin cơ bản như:
+   - Họ và tên.
+   - Địa chỉ email.
+   - Mật khẩu.
+   - Xác nhận mật khẩu.
+5. Gửi thông tin: Người dùng điền đầy đủ thông tin và nhấn nút "Đăng ký".
+6. Xác thực Email:
+   - Hệ thống gửi một email xác thực đến địa chỉ người dùng đã cung cấp.
+   - Ứng dụng hiển thị thông báo: "Vui lòng kiểm tra email để xác thực tài khoản".
+7. Kích hoạt tài khoản: Người dùng mở email và nhấn vào đường link xác thực.
+8. Đăng nhập tự động: Sau khi xác thực thành công, ứng dụng tự động đăng nhập và chuyển người dùng đến màn hình chính.
+9. Kết thúc: Người dùng đã sẵn sàng để sử dụng các tính năng của ứng dụng.
+
+### User Flow 4: Quản lý món đồ đã đăng và hoàn tất giao dịch
+Luồng này mô tả cách người cho (Giver) quản lý tin đăng của mình sau khi có người liên hệ, cho đến khi hoàn tất giao dịch.
+
+1. Bắt đầu: Người cho nhận được tin nhắn từ một người muốn xin đồ (Receiver).
+2. Kiểm tra tin nhắn: Người cho vào mục "Tin nhắn" để xem và trả lời người nhận.
+3. Thỏa thuận trao đổi: Hai bên sử dụng tính năng chat để trao đổi thêm thông tin và thống nhất thời gian, địa điểm giao nhận.
+4. Giao dịch ngoài đời thực: Hai bên gặp mặt và hoàn tất việc cho/nhận đồ.
+5. Cập nhật trạng thái: Người cho quay lại ứng dụng và vào mục "Quản lý tin đăng" trong hồ sơ cá nhân.
+6. Chọn món đồ đã cho: Tìm và chọn món đồ vừa giao dịch thành công.
+7. Đánh dấu "Đã tặng": Nhấn vào tùy chọn, ví dụ: "Đánh dấu đã tặng" hoặc "Ẩn tin".
+8. Xác nhận: Hệ thống hiển thị hộp thoại yêu cầu xác nhận. Người cho nhấn "Đồng ý".
+9.Giao dịch hoàn tất:
+- Hệ thống cập nhật trạng thái món đồ, ẩn nó khỏi trang tìm kiếm công khai.
+- Hệ thống tự động mở ra một lời nhắc, mời người cho để lại đánh giá cho người nhận (chuyển tiếp sang User Flow 5).
+10. Kết thúc: Giao dịch được ghi nhận là hoàn thành trong hệ thống.
+
+###User Flow 5: Để lại đánh giá sau khi trao đổi
+Luồng này rất quan trọng để xây dựng niềm tin trong cộng đồng, một yếu tố mà khảo sát đã nhấn mạnh là rào cản lớn.
+
+1. Bắt đầu: Ngay sau khi một giao dịch được đánh dấu là hoàn thành (theo User Flow 4).
+2. Hệ thống gợi ý đánh giá: Ứng dụng hiển thị một thông báo cho người cho: "Giao dịch thành công! Bạn vui lòng để lại đánh giá cho [Tên người nhận] để xây dựng cộng đồng uy tín nhé."
+3. Mở màn hình đánh giá: Người cho nhấn vào thông báo và được chuyển đến màn hình đánh giá.
+4. Thực hiện đánh giá: Trên màn hình này, người cho có thể:
+   - Chấm điểm uy tín (ví dụ: từ 1 đến 5 sao).
+   - Viết một vài nhận xét ngắn (không bắt buộc).
+5. Gửi đánh giá: Người cho nhấn nút "Gửi đánh giá".
+6. Cập nhật hồ sơ:
+   - Hệ thống lưu lại đánh giá và cập nhật điểm uy tín/lịch sử nhận xét trên hồ sơ của người nhận.
+   - Đồng thời, hệ thống gửi một thông báo cho người nhận, khuyến khích họ cũng để lại đánh giá cho người cho.
+7. Kết thúc: Đánh giá được hoàn tất, góp phần tăng độ tin cậy cho cả hai người dùng.
 
