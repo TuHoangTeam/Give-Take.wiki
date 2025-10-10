@@ -78,16 +78,16 @@ Các tính năng về uy tín và xác thực (Plan) có tác động rất cao 
 Dưới đây là luồng xử lý cho 2 tính năng MVP quan trọng nhất.
 
 ### User Flow 1: Đăng một món đồ cũ để cho đi
-**1. Bắt đầu**: Người dùng mở ứng dụng và đã đăng nhập.
-**2. Nhấn nút "Đăng tin":** Nhấn vào biểu tượng dấu "+" trên thanh điều hướng.
-**3. Thêm hình ảnh:** Chọn tải lên ảnh từ thư viện hoặc chụp ảnh mới.
-**4. Nhập thông tin:**
+1. Bắt đầu**: Người dùng mở ứng dụng và đã đăng nhập.
+2. Nhấn nút "Đăng tin":** Nhấn vào biểu tượng dấu "+" trên thanh điều hướng.
+3. Thêm hình ảnh:** Chọn tải lên ảnh từ thư viện hoặc chụp ảnh mới.
+4. Nhập thông tin:**
   - Tiêu đề món đồ.
   - Mô tả chi tiết (tình trạng, lý do cho đi). 
   - Chọn danh mục (quần áo, sách, đồ điện tử...).
   - Chọn hình thức (Cho tặng / Trao đổi).
-**5. Chọn vị trí: Chọn khu vực/trường học.
-**6. Xác nhận và Đăng: Xem lại thông tin và nhấn "Đăng".
+5. Chọn vị trí: Chọn khu vực/trường học.
+6. Xác nhận và Đăng: Xem lại thông tin và nhấn "Đăng".
 7. Kết thúc: Món đồ xuất hiện trên trang chủ và trong hồ sơ cá nhân của người dùng.
 
 ### User Flow 2: Tìm và liên hệ xin một món đồ
