@@ -1,5 +1,18 @@
+Chào mừng đến với Wiki của dự án Give & Take. Đây là trung tâm tài liệu, nơi lưu trữ toàn bộ thông tin về quá trình nghiên cứu, thiết kế và phát triển ứng dụng.
 # Give & Take Wiki Home
 ## Mục lục
+1. [ Project Overview]()
+
+2. [Market Research]()
+
+3. [Business Model Canvas]()
+
+4. [MVP Features]()
+
+5. [User Flows]()
+
+
+
 [1. What — Give & Take là gì](https://github.com/TuHoangTeam/Give-Take/wiki#1-what--give--take-l%C3%A0-g%C3%AC)
 
 [2. Why — Tại sao cần Give & Take](https://github.com/TuHoangTeam/Give-Take/wiki#2-why--t%E1%BA%A1i-sao-c%E1%BA%A7n-give--take)
@@ -15,7 +28,13 @@
 [7. Hướng dẫn cài đặt & sử dụng](https://github.com/TuHoangTeam/Give-Take/wiki#7-h%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-c%C3%A0i-%C4%91%E1%BA%B7t--s%E1%BB%AD-d%E1%BB%A5ng)
 
 ***
+## Project Overview
+- Project Name: Give & Take
 
+- Slogan: Đồ cũ người bỏ, đồ mới người cần - Kết nối cộng đồng, lan tỏa giá trị.
+
+- Project Purpose and Goals:
+"Give & Take" là một ứng dụng di động được xây dựng để giải quyết vấn đề xử lý đồ cũ đang gây nhiều bất cập về môi trường, xã hội và niềm tin. Dự án nhằm mục tiêu tạo ra một nền tảng kết nối cộng đồng, đặc biệt là sinh viên và các cộng đồng địa phương (khu trọ, trường học), để họ có thể dễ dàng cho đi, trao đổi hoặc bán lại những món đồ không còn sử dụng. Mục tiêu của chúng tôi là thúc đẩy lối sống bền vững, giảm thiểu rác thải, xây dựng một cộng đồng chia sẻ dựa trên sự tin tưởng và tiện lợi.
 
 ## 1. What — Give & Take là gì
 "Give & Take" là một ứng dụng di động hỗ trợ chia sẻ đồ cũ, được thiết kế đặc biệt để kết nối cộng đồng trong việc trao đổi, tặng hoặc bán các món đồ không còn sử dụng. Cốt lõi của ứng dụng là nền tảng giúp người dùng dễ dàng đăng tải và tìm kiếm đồ cũ (như quần áo, sách vở, dụng cụ học tập, đồ điện tử nhỏ), thúc đẩy lối sống bền vững và giảm lãng phí. Nó tập trung vào cộng đồng địa phương như sinh viên, khu trọ hoặc trường học, với các tính năng như hệ thống điểm uy tín để xây dựng niềm tin và động lực tham gia.
