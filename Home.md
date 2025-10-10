@@ -29,20 +29,14 @@ Chào mừng đến với Wiki của dự án Give & Take. Đây là trung tâm 
 Thị trường hiện tại có nhiều nền tảng cho phép trao đổi đồ cũ, tuy nhiên chủ yếu tập trung vào mục đích mua bán và chưa giải quyết triệt để các rào cản về niềm tin, sự tiện lợi cho việc cho/tặng miễn phí trong cộng đồng nhỏ.  Chúng tôi đã nghiên cứu 5 giải pháp tương tự để xác định khoảng trống thị trường.
 
 ### Phân tích đối thủ cạnh tranh:
-``<html>``
-``<body>``
-``<!--StartFragment--><html><head></head><body><div contenteditable="true" translate="no" class="ProseMirror" style="animation: 0s ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(27, 28, 29); inset: auto; clear: none; clip: auto; color: rgb(27, 28, 29); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 0px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgba(0, 0, 0, 0) solid 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;">``
-``Tên sản phẩm | Điểm mạnh | Điểm yếu | Khoảng trống cho Give & Take``
-``-- | -- | -- | --``
-``Chợ Tốt | - Giao diện đơn giản, dễ đăng tin.- Phổ biến tại Việt Nam, lượng người dùng lớn.- Hỗ trợ lọc theo vị trí. | - Thiếu hệ thống xác thực người dùng mạnh mẽ, dễ lừa đảo.- Chủ yếu là mua bán, không tập trung vào cho/tặng miễn phí. |  ``
-``Facebook Marketplace | - Tích hợp sẵn với Facebook, dễ tiếp cận.- Niềm tin dựa trên profile cá nhân, bạn chung.- Lọc vị trí tốt. | - Không được thiết kế chuyên cho việc cho/tặng.- Nhiều tin giả, khó kiểm soát chất lượng. |  ``
-``5giay.vn | - Là một diễn đàn rao vặt lâu đời, miễn phí. | - Giao diện lỗi thời, khó sử dụng với người trẻ.- Không có chat tích hợp, không có hệ thống xác thực.- Không phù hợp cho thiết bị di động. |  ``
-``Shopee (Used Items) | - Hệ thống đánh giá và đảm bảo (Shopee Guarantee) tạo niềm tin cao.- Giao diện và bộ lọc quen thuộc, tốt. | - Tập trung hoàn toàn vào bán hàng, không có tính năng cho/tặng.- Phí vận chuyển có thể cao.- Mang tính toàn quốc, thiếu kết nối cộng đồng địa phương. |  ``
-``Olio (App quốc tế) | - Tập trung mạnh vào chia sẻ miễn phí (đặc biệt là đồ ăn).- Xây dựng cộng đồng địa phương mạnh mẽ. | - Chưa phổ biến tại Việt Nam.- Giao diện có thể hơi phức tạp cho người mới. | Học hỏi mô hình tập trung vào cộng đồng địa phương và áp dụng cho thị trường đồ cũ đa dạng hơn tại Việt Nam.``
 
-``</div></body></html><!--EndFragment-->``
-``</body>``
-``</html>``
+| Tên sản phẩm | Điểm mạnh | Điểm yếu | Khoảng trống cho Give & Take |
+| :--- | :--- | :--- | :--- |
+| **Chợ Tốt** | - Giao diện đơn giản, dễ đăng tin.<br>- Phổ biến tại Việt Nam, lượng người dùng lớn.<br>- Hỗ trợ lọc theo vị trí. | - Thiếu hệ thống xác thực người dùng mạnh mẽ, dễ lừa đảo.<br>- Chủ yếu là mua bán, không tập trung vào cho/tặng miễn phí. | Tập trung vào **xây dựng niềm tin** và **thúc đẩy văn hóa cho/tặng**. |
+| **Facebook Marketplace** | - Tích hợp sẵn với Facebook, dễ tiếp cận.<br>- Niềm tin dựa trên profile cá nhân, bạn chung.<br>- Lọc vị trí tốt. | - Không được thiết kế chuyên cho việc cho/tặng.<br>- Nhiều tin giả, khó kiểm soát chất lượng. | Tạo một nền tảng **chuyên biệt, có kiểm duyệt** cho việc trao đổi đồ cũ. |
+| **5giay.vn** | - Là một diễn đàn rao vặt lâu đời, miễn phí. | - Giao diện lỗi thời, khó sử dụng với người trẻ.<br>- Không có chat tích hợp, không có hệ thống xác thực.<br>- Không phù hợp cho thiết bị di động. | Cung cấp **trải nghiệm di động mượt mà** và các tính năng hiện đại. |
+| **Shopee (Used Items)** | - Hệ thống đánh giá và đảm bảo (Shopee Guarantee) tạo niềm tin cao.<br>- Giao diện và bộ lọc quen thuộc, tốt. | - Tập trung hoàn toàn vào bán hàng, không có tính năng cho/tặng.<br>- Phí vận chuyển có thể cao.<br>- Mang tính toàn quốc, thiếu kết nối cộng đồng địa phương. | Xây dựng **tính kết nối cộng đồng địa phương**, khuyến khích gặp gỡ và trao đổi trực tiếp. |
+| **Olio (App quốc tế)** | - Tập trung mạnh vào chia sẻ miễn phí (đặc biệt là đồ ăn).<br>- Xây dựng cộng đồng địa phương mạnh mẽ. | - Chưa phổ biến tại Việt Nam.<br>- Giao diện có thể hơi phức tạp cho người mới. | **Học hỏi mô hình** tập trung vào cộng đồng địa phương và áp dụng cho thị trường đồ cũ đa dạng hơn tại Việt Nam. |
 
 ### Gaps and Opportunities (Khoảng trống và Cơ hội):
 Nghiên cứu cho thấy một khoảng trống rõ ràng trên thị trường: thiếu một nền tảng tập trung vào việc cho/tặng miễn phí trong các cộng đồng địa phương (như trường đại học, khu trọ). Các giải pháp hiện tại yếu về việc xây dựng niềm tin thông qua xác thực và thiếu các cơ chế tạo động lực (gamification, achievement) để khuyến khích hành vi tái sử dụng. Đây chính là cơ hội để "Give & Take" phát triển, mang đến một giải pháp chuyên biệt, tiện lợi và đáng tin cậy.
@@ -50,6 +44,18 @@ Nghiên cứu cho thấy một khoảng trống rõ ràng trên thị trường:
 ***
 ## 3. Business Model Canvas
 Dưới đây là Mô hình Kinh doanh cho ứng dụng Give & Take.
+
+| Hạng mục | Nội dung chi tiết |
+| :--- | :--- |
+| **Problem (Vấn đề)** | Việc xử lý đồ cũ gặp nhiều bất cập về môi trường, xã hội và niềm tin. |
+| **Solution (Giải pháp)** | Ứng dụng "Give & Take" - Nền tảng kết nối cộng đồng trao đổi, tặng, bán đồ cũ. |
+| **Value Proposition (Giá trị mang lại)** | - Cho phép mọi người đăng tải đồ cũ, trao đổi với nhau một cách tiện lợi, tiết kiệm và bền vững.<br>- Xây dựng cộng đồng chia sẻ, gắn kết dựa trên sự tin tưởng. |
+| **Advantage (Lợi thế cạnh tranh)** | - Tiện lợi, tiết kiệm.<br>- Bền vững, có tính cộng đồng.<br>- Tập trung vào xác thực và xây dựng niềm tin. |
+| **Customer/User Segents (Phân khúc khách hàng)** | - **Người cho đi:** Cá nhân, hộ gia đình có đồ cũ.<br>- **Người nhận:** Sinh viên, người thu nhập thấp, người quan tâm lối sống bền vững.<br>- **Tổ chức:** Nhóm thiện nguyện, các tổ chức môi trường. |
+| **Metrics (Các chỉ số đo lường)** | Số lượng đồ cũ được đăng tải mỗi tháng. (Kỳ vọng: 20-50 món/tháng). |
+| **Channels (Kênh phân phối)** | Cửa hàng ứng dụng di động (App Store, Google Play). |
+| **Cost Structure (Cấu trúc chi phí)** | Phí xây dựng và duy trì app. (Hosting, bảo mật, marketing). |
+| **Revenue Streams (Dòng doanh thu)** | - Quảng cáo từ các đối tác.<br>- Gói hội viên nâng cao (tính năng premium). |
 
 ### Unique Value Proposition (Điểm giá trị độc đáo):
 So với các đối thủ, "Give & Take" không chỉ là một nền tảng trao đổi, mà là một công cụ xây dựng cộng đồng bền vững. Chúng tôi tập trung vào việc cho đi miễn phí, thúc đẩy tương tác trong phạm vi hẹp (trường học/khu trọ), và xây dựng niềm tin thông qua hệ thống xác thực và điểm uy tín/thành tựu (achievement)  - điều mà các nền tảng thương mại điện tử thuần túy bỏ qua.
@@ -60,7 +66,10 @@ Dựa trên phân tích khảo sát và để đảm bảo ra mắt sản phẩm
 
 ### Impact-Effort Matrix:
 
-
+| | **Low Effort (Nỗ lực thấp)** | **High Effort (Nỗ lực cao)** |
+| :--- | :--- | :--- |
+| **High Impact (Tác động cao)** | **1. Do First (Làm ngay)**<br>- Đăng/Tìm kiếm đồ dễ dàng<br>- Chat trực tiếp hẹn trao đổi<br>- Bộ lọc tìm kiếm cơ bản (loại đồ, tình trạng)<br>- Đăng ký/Đăng nhập | **2. Plan (Lên kế hoạch)**<br>- Hệ thống điểm uy tín/đánh giá người dùng<br>- Xác thực người dùng (vd: email sinh viên) |
+| **Low Impact (Tác động thấp)** | **3. Fill-ins (Làm nếu có thời gian)**<br>- Gợi ý đồ theo nhu cầu cá nhân<br>- Hệ thống thành tựu (achievement) đơn giản | **4. Postpone (Để sau)**<br>- Tích hợp bản đồ tìm kiếm vị trí địa lý gần nhất<br>- Thông báo wishlist |
 
 
 ### Justification for MVP Features (Lý giải lựa chọn):
