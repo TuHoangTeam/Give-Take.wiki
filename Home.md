@@ -176,7 +176,7 @@ Luồng này mô tả cách người cho (Giver) quản lý tin đăng của mì
 - Hệ thống tự động mở ra một lời nhắc, mời người cho để lại đánh giá cho người nhận (chuyển tiếp sang User Flow 5).
 10. Kết thúc: Giao dịch được ghi nhận là hoàn thành trong hệ thống.
 
-###User Flow 5: Để lại đánh giá sau khi trao đổi
+### User Flow 5: Để lại đánh giá sau khi trao đổi
 Luồng này rất quan trọng để xây dựng niềm tin trong cộng đồng, một yếu tố mà khảo sát đã nhấn mạnh là rào cản lớn.
 
 1. Bắt đầu: Ngay sau khi một giao dịch được đánh dấu là hoàn thành (theo User Flow 4).
